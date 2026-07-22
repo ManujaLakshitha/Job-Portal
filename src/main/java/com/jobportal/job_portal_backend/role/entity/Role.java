@@ -1,14 +1,17 @@
 package com.jobportal.job_portal_backend.role.entity;
 
-import jakarta.persistence.*;
-import lombok.Data;
 
-import java.time.LocalDateTime;
+import jakarta.persistence.*;
+import lombok.*;
 
 @Entity
 @Table(name = "roles")
-@Data
+@Getter
+@Setter
+@NoArgsConstructor
+@AllArgsConstructor
 public class Role {
+
 
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
@@ -18,6 +21,4 @@ public class Role {
     @Column(nullable = false, unique = true)
     private String name;
 
-
-    private LocalDateTime createdAt;
 }
